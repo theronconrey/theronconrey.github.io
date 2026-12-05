@@ -4,6 +4,8 @@ title: "The Shield Ogham Project"
 date: 2026-12-05
 ---
 
+![THERON in Modern Compact Shield Ogham, bold](/assets/theron-bold-800-black.png){:class="img-responsive"}
+
 I spent the last few nights building something a bit off the beaten path for me: **The Shield Ogham Project**, an open font for the Ogham alphabet, drawn in the shield style from the Book of Ballymote. I was sketching out a few tattoo ideas and somehow ended up here. This won't be the last font I work on so I'm also working on a foundry engine to help make this process a bit easier to manage. More on that later.
 
 ---
