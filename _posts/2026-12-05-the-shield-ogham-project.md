@@ -14,7 +14,7 @@ Shield Ogham is a variant of the Ogham script that appears in the Book of Ballym
 
 It's a modern design convention, not a claim of historical accuracy. The README is upfront about that, and it points back to the manuscript and the scholarship I leaned on.
 
-It's rare to get to build something that takes a thing from a 700 year old manuscript and makes it work on a keyboard today. Type a name, pick a font, and a shield-style alphabet that lived on a single folio of a medieval book shows up in a terminal or a document. That was a lot of fun, and I'm glad it's out of the manuscript and into something people can actually use.
+It's wild being able to build something on Linux with Claude that takes something from a 700 year old manuscript and makes it useable with software and word processors today. Make sure to read up on this and please drop me a note if you happen to use it!
 
 ---
 
@@ -23,5 +23,19 @@ It's rare to get to build something that takes a thing from a 700 year old manus
 The code, specimens and release notes are on GitHub, and the first release is tagged at v0.460. It ships as static TTFs, a TrueType Collection and a variable font, all under the SIL Open Font License.
 
 - [github.com/theronconrey/the-shield-ogham-project](https://github.com/theronconrey/the-shield-ogham-project)
+
+---
+
+## References
+
+- Deborah Hayden, [In Lebor Ogaim, 'The Book of Ogam'](https://ogham.glasgow.ac.uk/index.php/2022/06/29/in-lebor-ogaim-the-book-of-ogam/), OG(H)AM research project, University of Glasgow. Start here; Figure 2 reproduces the Shield Ogham example from folio 170r.
+- [Irish Script on Screen: Book of Ballymote, RIA MS 23 P 12](https://www.isos.dias.ie/RIA/RIA_MS_23_P_12.html), the digitized manuscript.
+- [TITUS, Goethe University Frankfurt: The Ogham Script and Its Usage](https://titus.uni-frankfurt.de/didact/idg/kelt/ogamabb.htm), alphabet charts.
+- George Calder (ed. and trans.), [Auraicept na n-Éces: The Scholars' Primer](https://archive.org/details/auraicept00calduoft) (1917).
+- Deborah Hayden, [The origins of manuscript ogam and medieval Irish grammatical tradition](https://ogham.glasgow.ac.uk/index.php/2022/01/05/the-origins-of-manuscript-ogam-and-medieval-irish-grammatical-tradition/).
+- Chantal Kobel, [Ogam script and cryptography in the Irish legal manuscript tradition](https://ogham.glasgow.ac.uk/index.php/2023/08/22/ogam-script-and-cryptography-in-the-irish-legal-manuscript-tradition-guest-blog-by-dr-chantal-kobel/).
+- [Unicode Ogham chart](https://www.unicode.org/charts/script/chart_Ogham.html).
+
+Manuscript images are credited to the Royal Irish Academy and Irish Script on Screen (DIAS).
 
 <p style="text-align: center; margin-top: 1em;"><a href="https://github.com/theronconrey/the-shield-ogham-project">The Shield Ogham Project on GitHub</a></p>
