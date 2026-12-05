@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "The Shield Ogham Project: a medieval alphabet you can type"
+title: "The Shield Ogham Project"
 date: 2026-12-05
 ---
 
@@ -14,6 +14,8 @@ Shield Ogham is a variant of the Ogham script that appears in the Book of Ballym
 
 It's a modern design convention, not a claim of historical accuracy. The README is upfront about that, and it points back to the manuscript and the scholarship I leaned on.
 
+It's rare to get to build something that takes a thing from a 700 year old manuscript and makes it work on a keyboard today. Type a name, pick a font, and a shield-style alphabet that lived on a single folio of a medieval book shows up in a terminal or a document. That was a lot of fun, and I'm glad it's out of the manuscript and into something people can actually use.
+
 ---
 
 ## Where it lives
@@ -21,11 +23,5 @@ It's a modern design convention, not a claim of historical accuracy. The README 
 The code, specimens and release notes are on GitHub, and the first release is tagged at v0.460. It ships as static TTFs, a TrueType Collection and a variable font, all under the SIL Open Font License.
 
 - [github.com/theronconrey/the-shield-ogham-project](https://github.com/theronconrey/the-shield-ogham-project)
-
----
-
-## The part I liked
-
-It's rare to get to build something that takes a thing from a 700 year old manuscript and makes it work on a keyboard today. Type a name, pick a font, and a shield-style alphabet that lived on a single folio of a medieval book shows up in a terminal or a document. That was a lot of fun, and I'm glad it's out of the manuscript and into something people can actually use.
 
 <p style="text-align: center; margin-top: 1em;"><a href="https://github.com/theronconrey/the-shield-ogham-project">The Shield Ogham Project on GitHub</a></p>
