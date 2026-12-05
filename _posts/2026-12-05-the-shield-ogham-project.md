@@ -36,6 +36,4 @@ The code, specimens and release notes are on GitHub, and the first release is ta
 - Chantal Kobel, [Ogam script and cryptography in the Irish legal manuscript tradition](https://ogham.glasgow.ac.uk/index.php/2023/08/22/ogam-script-and-cryptography-in-the-irish-legal-manuscript-tradition-guest-blog-by-dr-chantal-kobel/).
 - [Unicode Ogham chart](https://www.unicode.org/charts/script/chart_Ogham.html).
 
-Manuscript images are credited to the Royal Irish Academy and Irish Script on Screen (DIAS).
-
 <p style="text-align: center; margin-top: 1em;"><a href="https://github.com/theronconrey/the-shield-ogham-project">The Shield Ogham Project on GitHub</a></p>
